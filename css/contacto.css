@@ -1,0 +1,175 @@
+/* ==========================================
+   SECCIÓN DE CONTACTO Y FORMULARIO
+   ========================================== */
+.contacto {
+  padding: 20px 0;
+  min-height: 70vh;
+}
+
+.mapa-contenedor {
+  margin-top: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--borde-color);
+}
+
+.contacto-foto {
+  margin-bottom: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--borde-color);
+}
+
+.contacto-foto img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.mapa-contenedor iframe {
+  width: 100%;
+  height: 250px;
+  border: 0;
+  display: block;
+}
+
+.contacto-contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 40px;
+  width: 100%;
+}
+
+.contacto-info,
+.contacto-formulario {
+  flex: 1 1 320px;
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+  background: var(--fondo-tarjeta);
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--borde-color);
+  color: var(--texto-principal);
+  text-align: left;
+}
+.enlace-instagram {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--dorado);
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.enlace-instagram:hover {
+  color: var(--dorado-claro);
+  transform: translateX(3px);
+}
+
+.icono-instagram {
+  width: 26px;
+  height: 26px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+.contacto-formulario {
+  display: flex;
+  flex-direction: column;
+}
+
+.contacto-info h3,
+.contacto-formulario h3 {
+  color: var(--dorado);
+  margin-bottom: 20px;
+}
+
+.contacto-info p {
+  margin-bottom: 15px;
+  color: var(--texto-secundario);
+  font-size: 1.1rem;
+}
+
+.contacto-info a {
+  color: var(--dorado);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contacto-formulario form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.campo-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: var(--texto-principal);
+}
+
+.campo-form input,
+.campo-form select,
+.campo-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  background: var(--fondo-oscuro);
+  border: 1px solid var(--borde-color);
+  color: var(--texto-principal);
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.campo-form select {
+  cursor: pointer;
+}
+
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+  border-color: var(--dorado);
+  outline: none;
+}
+
+.campo-form.campo-mensaje {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.campo-form.campo-mensaje textarea {
+  flex: 1;
+  min-height: 110px;
+  resize: vertical;
+}
+
+.contacto-formulario button[type="submit"] {
+  background-color: var(--dorado);
+  color: #000;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contacto-formulario button[type="submit"]:hover {
+  background-color: var(--dorado-claro);
+}
+
+@media (max-width: 600px) {
+  .contacto-info,
+  .contacto-formulario {
+    padding: 20px;
+  }
+}

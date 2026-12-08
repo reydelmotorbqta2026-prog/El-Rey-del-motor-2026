@@ -1,0 +1,111 @@
+/* ==========================================
+   SECCIÓN DE SERVICIOS
+   ========================================== */
+.servicios {
+  padding-bottom: 50px;
+  padding-top: 0px;
+  background-color: var(--fondo-tarjeta);
+  border-top: 1px solid var(--borde-color);
+  border-bottom: 1px solid var(--borde-color);
+}
+
+.cuadricula-servicios {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.caja-servicio {
+  position: relative;
+  padding: 80px 50px;
+  min-height: 300px;
+  border-radius: 12px;
+  border: 1px solid var(--borde-color);
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.caja-servicio::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 15, 17, 0.78);
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(1px);
+  z-index: 1;
+}
+
+.caja-servicio h4,
+.caja-servicio p,
+.caja-servicio .boton-servicio {
+  position: relative;
+  z-index: 2;
+}
+
+.caja-servicio h4 {
+  color: var(--dorado);
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.caja-servicio p {
+  color: var(--texto-principal);
+  font-size: 1.2rem;
+  max-width: 750px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.boton-servicio {
+  display: inline-block;
+  padding: 14px 35px;
+  background-color: var(--rojo);
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.05rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.boton-servicio:hover {
+  background-color: var(--rojo-claro);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(229, 9, 20, 0.45);
+}
+
+.caja-servicio:hover {
+  transform: translateY(-5px);
+  border-color: var(--dorado);
+  box-shadow: 0 12px 30px rgba(212, 175, 55, 0.2);
+}
+
+/* Adaptación responsiva de servicios */
+@media (max-width: 768px) {
+  .caja-servicio {
+    padding: 50px 25px;
+    min-height: 200px;
+  }
+
+  .caja-servicio h4 {
+    font-size: 1.7rem;
+  }
+
+  .caja-servicio p {
+    font-size: 1.05rem;
+  }
+}

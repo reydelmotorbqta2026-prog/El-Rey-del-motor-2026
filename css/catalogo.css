@@ -1,0 +1,217 @@
+/* ==========================================
+   SECCIÓN DE CATÁLOGO Y TARJETAS DE MOTORES
+   ========================================== */
+.catalogo {
+  padding: 40px 20px;
+}
+
+.catalogo .contenedor {
+  padding-top: 20px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* ==========================================
+   BARRA SUPERIOR DE SELECCIÓN DE MARCAS
+   ========================================== */
+.encabezado-catalogo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.encabezado-catalogo h2 {
+  color: var(--dorado);
+  font-size: 2rem;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.encabezado-catalogo p {
+  color: var(--texto-secundario);
+  margin-bottom: 22px;
+}
+
+.selector-marcas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn-marca {
+  background-color: #161616;
+  color: var(--texto-principal);
+  border: 1px solid #2a2a2a;
+  padding: 10px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.25s ease;
+}
+
+.btn-marca:hover {
+  border-color: #f5c518;
+  color: #f5c518;
+  transform: translateY(-2px);
+}
+
+.btn-marca.activo {
+  background-color: #f5c518;
+  color: #0f0f11;
+  border-color: #f5c518;
+  box-shadow: 0 4px 15px rgba(245, 197, 24, 0.3);
+}
+
+/* ==========================================
+   LAYOUT Y CUADRÍCULA DE MOTORES
+   ========================================== */
+.catalogo-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.catalogo-contenido {
+  width: 100%;
+  padding-top: 2%;
+  padding-bottom: 2%;
+}
+
+.cuadricula {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 24px;
+}
+
+.tarjeta {
+  background-color: #161616;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta:hover {
+  transform: translateY(-5px);
+  border-color: #f5c518;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+.tarjeta h3 {
+  color: #ffffff;
+  font-size: 1.25rem;
+  margin-top: 0;
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+
+.tarjeta p {
+  color: #b0b0b0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.tarjeta .precio {
+  color: #f5c518;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.tarjeta a {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #e11d23;
+  color: #ffffff;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 16px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.tarjeta a:hover {
+  background-color: #b9151a;
+}
+
+.motor-img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #2a2a2a;
+  margin-bottom: 14px;
+  display: block;
+}
+
+/* ==========================================
+   ADAPTACIÓN RESPONSIVA DEL CATÁLOGO
+   ========================================== */
+@media (max-width: 900px) {
+  .catalogo-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .catalogo-layout aside,
+  .filtros {
+    position: static;
+    max-height: none;
+    width: 100%;
+  }
+}
+
+@media (max-width: 850px) {
+  .catalogo-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .catalogo-layout {
+    flex-direction: column;
+  }
+
+  .sidebar-filtros {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .catalogo {
+    padding: 25px 14px;
+  }
+
+  .btn-marca {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+
+  .cuadricula {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .tarjeta {
+    padding: 18px;
+  }
+
+  .motor-img {
+    height: 200px;
+  }
+
+  .tarjeta a {
+    padding: 14px 16px;
+    font-size: 1rem;
+  }
+}
